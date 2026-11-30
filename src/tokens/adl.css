@@ -23,6 +23,7 @@
   --adl-text-primary-inverse: #ffffff;
   --adl-text-membership: #408267;
   --adl-text-button-disabled: rgba(0, 0, 0, 0.3);
+  --adl-text-error: #d92b2b;
 
   /* border/* */
   --adl-border-primary: #000000;

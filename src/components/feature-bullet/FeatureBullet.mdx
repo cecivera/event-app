@@ -1,0 +1,34 @@
+import { Meta, Canvas, Controls } from "@storybook/addon-docs/blocks";
+import * as Stories from "./FeatureBullet.stories";
+
+<Meta of={Stories} name="Docs" />
+
+# Feature bullet
+
+Explains, per guest type, what the app offers. At most three per screen.
+
+- **Figma:** Events - Shangai, page "Onboarding and Help" (node Onboarding / Bullet)
+- **Theme:** colours come from the `--ss-*` tokens (`data-theme` on an ancestor)
+
+## Try it
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />
+
+## In a list
+
+<Canvas of={Stories.ByGuestType} />
+
+Copy per guest type (guest, VIP, press, remote) lives in the event configuration.
+
+## Usage
+
+```tsx
+<ul>
+  {copy.bullets.map((text) => <FeatureBullet key={text}>{text}</FeatureBullet>)}
+</ul>
+```
+
+## Accessibility
+
+Real list items; the square marker is decorative.

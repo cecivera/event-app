@@ -1,0 +1,44 @@
+import { Meta, Canvas, Controls } from "@storybook/addon-docs/blocks";
+import * as Stories from "./InvalidResult.stories";
+
+<Meta of={Stories} name="Docs" />
+
+# Invalid result
+
+Replaces a dead end at the door with a reason and one clear next step. Uses the ADL Button.
+
+- **Figma:** Events - Shangai, page "Onboarding and Help" (node 125:250)
+- **Theme:** colours come from the `--ss-*` tokens (`data-theme` on an ancestor)
+
+## Try it
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />
+
+## Reasons
+
+| Reason | Next step |
+|---|---|
+| Code not found | Check the code again |
+| Already checked in (with the time) | Ask for ID |
+| Not valid for this event | Call supervisor |
+
+<Canvas of={Stories.AlreadyCheckedIn} />
+<Canvas of={Stories.OtherEvent} />
+
+## Usage
+
+```tsx
+<InvalidResult
+  reason="Code not found"
+  code="SS-9999"
+  detail="No guest has this code."
+  actionLabel="Check the code again"
+  followUp="Type it again as it appears on the pass."
+  onAction={focusCodeInput}
+/>
+```
+
+## Accessibility
+
+`role="alert"` announces the result. The reason is written, not only shown in red.
