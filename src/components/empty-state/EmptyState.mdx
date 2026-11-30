@@ -1,0 +1,30 @@
+import { Meta, Canvas, Controls } from "@storybook/addon-docs/blocks";
+import * as Stories from "./EmptyState.stories";
+
+<Meta of={Stories} name="Docs" />
+
+# Empty state
+
+Used in the help view for remote guests, for example before live photos arrive.
+
+- **Figma:** Events - Shangai, page "Onboarding and Help" (node 125:247)
+- **Theme:** colours come from the `--ss-*` tokens (`data-theme` on an ancestor)
+
+## Try it
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />
+
+## Content
+
+Say **what** is coming and **when**.
+
+## Usage
+
+```tsx
+<EmptyState title="Live photos are coming" text="The first photos arrive on 15 October from 18:00." />
+```
+
+## Accessibility
+
+A heading plus a paragraph, so it is reachable by heading navigation.

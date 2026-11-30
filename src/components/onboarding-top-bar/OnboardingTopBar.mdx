@@ -1,0 +1,31 @@
+import { Meta, Canvas, Controls } from "@storybook/addon-docs/blocks";
+import * as Stories from "./OnboardingTopBar.stories";
+
+<Meta of={Stories} name="Docs" />
+
+# Onboarding top bar
+
+Shows where the guest is and lets them leave at any step.
+
+- **Figma:** Events - Shangai, page "Onboarding and Help" (node 125:13)
+- **Theme:** colours come from the `--ss-*` tokens (`data-theme` on an ancestor)
+
+## Try it
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />
+
+## Rules
+
+- Skip is visible on **every** step and goes straight to the pass.
+- Onboarding never asks for camera, notification or wallet permissions.
+
+## Usage
+
+```tsx
+<OnboardingTopBar step="2 of 3" onSkip={goToPass} />
+```
+
+## Accessibility
+
+Skip is a real button with a 44px touch target and a visible focus ring.

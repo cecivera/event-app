@@ -1,0 +1,30 @@
+import { Meta, Canvas, Controls } from "@storybook/addon-docs/blocks";
+import * as Stories from "./HelpRow.stories";
+
+<Meta of={Stories} name="Docs" />
+
+# Help row
+
+The help sheet opens from "I need help" on the Pass screen.
+
+- **Figma:** Events - Shangai, page "Onboarding and Help" (node 125:242)
+- **Theme:** colours come from the `--ss-*` tokens (`data-theme` on an ancestor)
+
+## Try it
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />
+
+## Content
+
+Write the label as the problem the guest has: "My QR won’t scan", "I can’t find my pass".
+
+## Usage
+
+```tsx
+<HelpRow label="My QR won’t scan" onClick={showCode} />
+```
+
+## Accessibility
+
+A full-width button, at least 64px tall.

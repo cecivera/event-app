@@ -1,0 +1,3 @@
+.box { display: flex; flex-direction: column; align-items: flex-start; gap: var(--ss-spacing-xs); padding: var(--ss-spacing-md); background: var(--adl-fill-hover); border-left: 4px solid var(--adl-text-error); color: var(--ss-color-text-primary); }
+.reason { color: var(--adl-text-error); }
+.label { margin-top: var(--ss-spacing-md); color: var(--ss-color-text-secondary); }

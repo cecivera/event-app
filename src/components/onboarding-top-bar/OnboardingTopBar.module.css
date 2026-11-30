@@ -1,0 +1,4 @@
+.bar { display: flex; align-items: center; justify-content: space-between; padding: var(--ss-spacing-sm) var(--ss-spacing-md); }
+.step { color: var(--ss-color-text-secondary); }
+.skip { min-width: 44px; min-height: 44px; padding: 0; background: none; border: 0; color: var(--ss-color-text-primary); text-align: right; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.skip:focus-visible { outline: 2px solid var(--ss-color-text-primary); outline-offset: 2px; }

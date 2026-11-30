@@ -1,0 +1,30 @@
+import { Meta, Canvas, Controls } from "@storybook/addon-docs/blocks";
+import * as Stories from "./WrittenCode.stories";
+
+<Meta of={Stories} name="Docs" />
+
+# Written code
+
+Fallback when the QR cannot be scanned: the guest shows the code and staff note it by hand.
+
+- **Figma:** Events - Shangai, page "Onboarding and Help" (node 125:245)
+- **Theme:** colours come from the `--ss-*` tokens (`data-theme` on an ancestor)
+
+## Try it
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />
+
+## Theming
+
+Always black on white, in every theme, to keep maximum contrast at the door.
+
+## Usage
+
+```tsx
+<WrittenCode code="SS-1002" />
+```
+
+## Accessibility
+
+White on black (21:1). Selectable text, not an image.

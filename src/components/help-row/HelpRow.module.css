@@ -1,0 +1,2 @@
+.row { display: flex; align-items: center; justify-content: space-between; gap: var(--ss-spacing-md); width: 100%; min-height: 64px; padding: var(--ss-spacing-md) 0; background: none; border: 0; border-bottom: 1px solid var(--ss-color-border-default); color: var(--ss-color-text-primary); text-align: left; cursor: pointer; }
+.row:focus-visible { outline: 2px solid var(--ss-color-text-primary); outline-offset: 2px; }

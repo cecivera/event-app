@@ -59,6 +59,21 @@ A new brand = a new `[data-theme="..."]` block in `tokens.css`.
 | `EarnPoints` | node 35:65 ("Suma puntos") | pending, done | Built with the ADL Button (SCAN) and ADL Tag (DONE). Figma still draws both by hand |
 | `Button` (ADL) | adidas Global Library 614:5356 | primary, secondary, membership; enabled, hover, disabled, loading; on dark; full width | Drop shadow and original arrow asset pending |
 | `Tag` (ADL) | adidas Global Library 629:3351 | default, subtle, membership; bold; on dark | World icon pending |
+| `OnboardingTopBar` | node 125:13 | step text, Skip | Skip on every step |
+| `LanguageOption` | "Onboarding / Language option" | selected, not selected | English and Simplified Chinese |
+| `FeatureBullet` | "Onboarding / Bullet" | default | Up to three per guest type |
+| `HelpRow` | node 125:242 | default | Help sheet entry |
+| `WrittenCode` | node 125:245 | default | Fallback when the QR won't scan |
+| `EmptyState` | node 125:247 | default | Says what is coming and when |
+| `InvalidResult` | node 125:250 | not found, already checked in, other event | Uses the ADL Button |
+
+Each new component has its own docs page in Storybook (`*.mdx`): purpose, states, usage and accessibility.
+
+## Onboarding and help
+
+- **Onboarding** (first open): language, what you can do (by guest type), optional adiClub step. Skip on every step, no permission requests.
+- **Help**: "I need help" on the Pass screen, the written code when the QR won't scan, and a separate view for remote guests.
+- **Check-in**: an invalid pass shows the reason and one next step.
 
 ## Open decisions
 

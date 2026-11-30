@@ -1,0 +1,2 @@
+.item { display: flex; align-items: baseline; gap: var(--ss-spacing-md); padding: var(--ss-spacing-sm) 0; list-style: none; color: var(--ss-color-text-primary); }
+.item::before { content: ""; flex: none; width: 8px; height: 8px; background: var(--ss-color-accent); }

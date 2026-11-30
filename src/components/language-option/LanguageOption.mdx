@@ -1,0 +1,33 @@
+import { Meta, Canvas, Controls } from "@storybook/addon-docs/blocks";
+import * as Stories from "./LanguageOption.stories";
+
+<Meta of={Stories} name="Docs" />
+
+# Language option
+
+The first onboarding step. The choice is remembered and applied across the app.
+
+- **Figma:** Events - Shangai, page "Onboarding and Help" (node Onboarding / Language option)
+- **Theme:** colours come from the `--ss-*` tokens (`data-theme` on an ancestor)
+
+## Try it
+
+<Canvas of={Stories.Playground} />
+<Controls of={Stories.Playground} />
+
+## States
+
+<Canvas of={Stories.Picker} />
+
+## Usage
+
+```tsx
+<div role="radiogroup" aria-label="Choose your language">
+  <LanguageOption label="English" lang="en" selected onSelect={() => setLang("en")} />
+  <LanguageOption label="简体中文" lang="zh-Hans" onSelect={() => setLang("zh")} />
+</div>
+```
+
+## Accessibility
+
+Exposed as a radio with `aria-checked`. Selection is shown with a check mark as well as colour.
